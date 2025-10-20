@@ -1,0 +1,372 @@
+@import url('https://discordstyles.github.io/HorizontalServerList/HorizontalServerList.css');
+
+/* Bottom HorizontalServerList. Simply remove the comments surrounding the @import to enable it. */
+@import url("https://discordstyles.github.io/HorizontalServerList/bottomhsl.css");
+
+:root {
+    --HSL-server-direction: column;
+    /* Direction of the server list. | OPTIONS: column, column-reverse | DEFAULT: column */
+    --HSL-server-alignment: flex-start;
+    /* Alignment of the server list. | OPTIONS: flex-start, center, flex-end | DEFAULT: flex-start */
+}
+
+html.az {
+    --btn-1-bs: 0 0 .1em var(--fg) inset;
+}
+
+html.a {
+    --op-aa-sh: 0 0 .2em var(--bg-d3) inset;
+    --btn-bs: 0 0 .2em var(--bg-d3);
+}
+
+:root {
+    color-scheme: dark;
+    --grid-sz: 10em;
+    --grid-ln: 3;
+    --nav-sz: 16em;
+    --sbw: 0.5em;
+    --sbh: 0.5em;
+    --fg: #ccc;
+    --fg-max: #fff;
+    --fg2-max: #fff;
+    --fg-weak: #bbb;
+    --bg-u6: #4c4c4c;
+    --bg-u5: #444;
+    --bg-u4: #383838;
+    --bg-u3: #333;
+    --bg-u2: #2b2b2b;
+    --bg-u1: #282828;
+    --bg: #222;
+    --bgg: var(--bg);
+    --bg-d1: #1c1c1c;
+    --bg-d2: #181818;
+    --bg-d3: #111;
+    --bg-max: #000;
+    --tab-alt: #f5a;
+    --row-alt: #282828;
+    --scroll: #eb0;
+    --sel-fg: var(--bg-d1);
+    --sel-bg: var(--fg);
+    --a: #fc5;
+    --a-b: #c90;
+    --a-hil: #fd9;
+    --a-dark: #e70;
+    --a-gray: #666;
+    --btn-fg: var(--a);
+    --btn-bg: rgba(128, 128, 128, 0.15);
+    --btn-h-fg: var(--a-hil);
+    --btn-h-bg: #805;
+    --btn-1-fg: #400;
+    --btn-1-bg: var(--a);
+    --btn-h-bs: var(--btn-bs);
+    --btn-h-bb: var(--btn-bb);
+    --btn-1-bs: var(--btn-bs);
+    --btn-1-bb: var(--btn-bb);
+    --btn-1h-fg: var(--btn-1-fg);
+    --btn-1h-bg: #fe8;
+    --btn-1h-bs: var(--btn-1-bs);
+    --btn-1h-bb: var(--btn-1-bb);
+    --chk-fg: var(--tab-alt);
+    --txt-sh: var(--bg-d2);
+    --txt-bg: var(--btn-bg);
+    --op-aa-fg: var(--a);
+    --op-aa-bg: var(--bg-d2);
+    --op-a-sh: rgba(0, 0, 0, 0.5);
+    --u2-btn-b1: #999;
+    --u2-sbtn-b1: #999;
+    --u2-txt-bg: var(--bg-u5);
+    --u2-tab-bg: linear-gradient(to bottom, var(--bg), var(--bg-u1));
+    --u2-tab-b1: rgba(128, 128, 128, 0.8);
+    --u2-tab-1-fg: #fd7;
+    --u2-tab-1-bg: linear-gradient(to bottom, #353, var(--bg) 80%);
+    --u2-tab-1-b1: #7c5;
+    --u2-tab-1-b2: #583;
+    --u2-tab-1-sh: #280;
+    --u2-b-fg: #fff;
+    --u2-b1-bg: #c38;
+    --u2-b2-bg: #d80;
+    --u2-inf-bg: #07a;
+    --u2-inf-b1: #0be;
+    --u2-ok-bg: #380;
+    --u2-ok-b1: #8e4;
+    --u2-err-bg: #900;
+    --u2-err-b1: #d06;
+    --ud-b1: #888;
+    --sort-1: #fb0;
+    --sort-2: #d09;
+    --sz-b: #aaa;
+    --sz-k: #4ff;
+    --sz-m: var(--tab-alt);
+    --sz-g: var(--a);
+    --sz-t: var(--sz-g);
+    --sz-p: var(--sz-t);
+    --srv-1: #aaa;
+    --srv-2: #a73;
+    --srv-3: #f4c;
+    --srv-3b: rgba(255, 68, 204, 0.6);
+    --tree-bg: #2b2b2b;
+    --g-play-bg: #750;
+    --g-play-b1: #c90;
+    --g-play-b2: #da4;
+    --g-play-sh: #b83;
+    --g-sel-fg: #fff;
+    --g-sel-bg: #925;
+    --g-sel-b1: #e39;
+    --g-sel-sh: #b36;
+    --g-fsel-bg: #d39;
+    --g-fsel-b1: #f4a;
+    --g-fsel-ts: #804;
+    --g-dfg: var(--srv-3);
+    --g-fg: var(--a-hil);
+    --g-bg: var(--bg-u2);
+    --g-b1: var(--bg-u4);
+    --g-b2: var(--bg-u5);
+    --g-g1: var(--bg-u2);
+    --g-g2: var(--bg-u5);
+    --g-f-bg: var(--bg-u4);
+    --g-f-b1: var(--bg-u5);
+    --g-f-fg: var(--a-hil);
+    --g-sh: rgba(0, 0, 0, 0.3);
+    --f-sh1: 0.33;
+    --f-sh2: 0.02;
+    --f-sh3: 0.2;
+    --f-h-b1: rgba(128, 128, 128, 0.7);
+    --f-play-bg: #fc5;
+    --f-play-fg: #000;
+    --f-sel-sh: #fc0;
+    --f-gray: #999;
+    --fm-off: #f6c;
+    --mp-sh: var(--bg-d3);
+    --mp-b-bg: rgba(0, 0, 0, 0.2);
+    --err-fg: #fff;
+    --err-bg: #a20;
+    --err-b1: #f00;
+    --err-ts: #500;
+}
+
+.theme-dark {
+    --background-base-lower: var(--bg);
+    --background-base-lowest: var(--bg);
+}
+
+.subtitleContainer_f75fb0 {
+    position: fixed;
+    top: var(--custom-app-top-bar-height);
+    z-index: 200;
+    left: 0px;
+    margin: 0px 10px;
+    width: calc(100% - 20px);
+}
+
+.title_f75fb0 {
+    background: var(--bg-u2) !important;
+    border: 1px solid var(--bg-u3);
+    box-shadow: 0 0 .3em var(--bg-d3);
+    border-radius: .3em;
+    justify-items: center;
+
+    .upperContainer__9293f {
+        align-items: center;
+    }
+}
+
+.dot__9293f {
+    display: none;
+}
+
+.sidebarList_c48ade {
+    margin-top: 68px;
+    border-radius: 0 .3em 0 0;
+    background: var(--bg-u2);
+    overscroll-behavior-y: none;
+    box-shadow: 0 0 1em var(--bg-d2), 0 -1px 0 rgba(128, 128, 128, 0.3);
+
+    .container__2637a {
+        background: var(--bg-u2);
+    }
+}
+
+.iconWrapper__9293f {
+    &::after {
+        position: relative;
+        content: "🟧";
+    }
+
+    &[aria-label="Threads"]::after {
+        content: "🧵";
+    }
+
+    .icon__9293f {
+        display: none;
+    }
+
+    &[aria-label="Notification Settings"]::after {
+        content: "🔔";
+    }
+
+    &[aria-label="Pinned Messages"]::after {
+        content: "📌";
+    }
+
+    &[aria-label="Hide Member List"]::after {
+        content: "👨‍👧‍👦";
+    }
+
+    &[aria-label="Show Member List"]::after {
+        content: "👪";
+    }
+
+    &.channelIcon__9293f::after {
+        content: "💬";
+    }
+}
+
+.scrollableContainer__74017 {
+    color: var(--fg);
+    background: var(--txt-bg);
+    border: none;
+    border-top-color: currentcolor;
+    border-right-color: currentcolor;
+    border-bottom-width: medium;
+    border-bottom-style: none;
+    border-bottom-color: currentcolor;
+    border-left-color: currentcolor;
+    box-shadow: 0 0 2px var(--txt-sh);
+    border-bottom: 1px solid #999;
+    border-bottom-color: rgb(153, 153, 153);
+    border-color: var(--a);
+    border-radius: .2em;
+    padding: .2em .3em;
+}
+
+.modeSelected__2ea32 .link__2ea32 {
+    color: var(--btn-1-fg);
+    background: var(--btn-1-bg);
+    text-shadow: none;
+
+    .name__2ea32,
+    .icon__2ea32,
+    .actionIcon_c69b6d {
+        color: var(--btn-1-fg);
+    }
+}
+
+
+.link__2ea32 {
+    border-radius: .3em;
+
+    .name__2ea32,
+    .icon__2ea32,
+    .actionIcon_c69b6d {
+        color: var(--a);
+    }
+}
+
+
+.trailing_c38106 {
+
+    .clickable_c99c29,
+    .iconWrapper__9293f {
+        width: auto;
+
+        &::after {
+            content: attr(aria-label);
+            color: var(--a);
+            font-size: 1em;
+        }
+
+        .svg__2338f,
+        .badge_c99c29,
+        .vc-toolbox-icon {
+            display: none;
+        }
+    }
+}
+
+:root {
+    --font-primary: sans-serif;
+    --font-serif: serif;
+    --font-mono: 'scp';
+    --fg: #ccc;
+    --fg-max: #fff;
+    --bg-u2: #2b2b2b;
+    --bg-u5: #444;
+}
+
+.guilds_c48ade {
+    background: var(--bg-u3);
+    z-index: 20;
+}
+
+.title_c38106 {
+    justify-content: start;
+    padding: 12px;
+
+    .lineClamp1__4bd52 {
+        color: var(--srv-1);
+
+        &::before {
+            content: "// ";
+            color: var(--srv-2);
+        }
+    }
+}
+
+.topic__6ec1a {
+    width: auto;
+    flex: unset;
+    order: 1;
+
+    &::after {
+        display: none;
+    }
+}
+
+.children__9293f {
+    display: contents;
+}
+
+.topicClickTarget__6ec1a {
+    width: 100%;
+}
+
+.upperContainer__9293f .toolbar__9293f .search__49676 {
+    /* Re-Iconify Search */
+    order: -1;
+
+    .searchBar__97492 {
+        /* Make the default state only show an icon that can be clicked. */
+        transition: all ease 0.3s;
+        width: 25px;
+        box-sizing: unset;
+        cursor: pointer;
+        background: none;
+        border: none;
+        padding: 0;
+
+        .icon__97492 {
+            height: 32px;
+            width: 32px;
+            scale: 1.2;
+            cursor: pointer;
+        }
+    }
+
+    .focused__97492 .searchBar__97492,
+    .open__97492 .searchBar__97492 {
+        /* Expand the search bar when focused, and keep it expanded when text is entered. These classes make it really easy, thanks discord! */
+        width: 225px;
+        box-sizing: border-box;
+        cursor: text;
+        background: var(--background-gradient-low, var(--input-background));
+        border: 1px solid var(--input-border);
+        padding: 2px 0;
+
+        .icon__97492 {
+            height: 24px;
+            width: 24px;
+            scale: 1;
+            cursor: pointer;
+        }
+    }
+}
